@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  backend:
+    image: ТВОЙ_НИК/backend-image:latest
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    image: ТВОЙ_НИК/frontend-image:latest
+    ports:
+      - "80:80"
+    restart: unless-stopped
+    depends_on:
+      - backend
