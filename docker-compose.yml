@@ -1,7 +1,7 @@
 version: '3.8'
 services:
   backend:
-    image: ТВОЙ_НИК/backend-image:latest
+    image: tubo3g/backend-image:latest
     ports:
       - "8000:8000"
     restart: unless-stopped
